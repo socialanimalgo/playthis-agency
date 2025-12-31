@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Modern agency website with SEO optimization\n\n- Next.js 14 with App Router and TypeScript\n- Tailwind CSS for modern styling\n- SEO-ready with metadata, Open Graph, Twitter Cards\n- Automatic sitemap and robots.txt generation\n- Responsive design with dark mode support\n- Portfolio showcase for plathis.app, booklio.live, workin-croatia.com\n- Vercel deployment ready\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
